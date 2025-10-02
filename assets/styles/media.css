@@ -1,0 +1,15 @@
+/* медиа запросы */
+@media (max-width: 1200px) {
+
+}
+@media (max-width: 992px) {
+
+}
+
+/* Планшет */
+@media (max-width: 767px) {
+    .hero__title{
+        font-size: 52px;
+    }
+
+}
